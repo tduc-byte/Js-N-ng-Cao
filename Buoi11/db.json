@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "name": "undefined",
+      "price": "",
+      "quantity": "",
+      "category": "",
+      "imageUrl": "undefined",
+      "id": "64d7"
+    },
+    {
+      "name": "Áo dài",
+      "price": "100000",
+      "quantity": "10",
+      "category": "1",
+      "imageUrl": "https://lamia.com.vn/storage/ao-dai/ao-dai-cach-tan-tay-phong-phoi-hoa-dinh-noi-ad138-5.jpg",
+      "id": "3aef"
+    }
+  ],
+  "users": [
+    {
+      "email": "admin@gmail.com",
+      "password": "$2a$10$0PGbJ7CqHLY0V7MYJs.6euXWbIB.TsBW/1CjE1B54eOLMfhI7a7eq",
+      "name": "admin",
+      "id": "1"
+    },
+    {
+      "email": "tducc@gmail.com",
+      "password": "$2a$10$ti8e3QhiOwJqrKLUuiW9muv0vczIG0njA9lByk5O4/dW8ubQ4ONcK",
+      "username": "admin",
+      "id": "hM7IC6D"
+    },
+    {
+      "email": "nguyenthetrungduc2@gmail.com",
+      "password": "$2a$10$l3HzOwhJzlrHN8BOGCZXL.NGXLJDXXbz5G8oSfiyF4VNu3N.ZAJMO",
+      "username": "hehe",
+      "id": "oWUhgft"
+    },
+    {
+      "email": "dinhtv7@fpt.edu.vnn",
+      "password": "$2a$10$i/5.BQ5cTGHqi.SPYtAEe.aiyjI4gyaxvYNmCb5Bcq.mUUxV100im",
+      "username": "admin",
+      "id": "TCwLqLC"
+    },
+    {
+      "email": "hihi@gmail.com",
+      "password": "$2a$10$4aRkKSfVA.aVgcJsRyMgY.TZ0nB6HwVz0h.2SdL2C4xB9tdcsb7MG",
+      "username": "hihi",
+      "id": "T2MXoSa"
+    }
+  ]
+}
