@@ -20,9 +20,7 @@ if (userInfo) {
     `;
 }
 if (idProduct) {
-    // lấy id từ url và call API lấy dữ liệu sản phẩm theo id
     axios.get(`${API}/${idProduct}`).then((data) => {
-        // đổ dữ liệu vào form
         document.getElementById("name").value = data.name;
         document.getElementById("price").value = data.price;
         document.getElementById("quantity").value = data.quantity;
@@ -101,7 +99,6 @@ const updateProduct = () => {
         .catch(() => console.log("Thất bại!"));
 };
 const addProduct = () => {
-    // call API thêm sản phẩm
     axios
         .post(`${API}/products/`, {
             name: document.getElementById("name").value,
@@ -125,8 +122,6 @@ const deleteProduct = (id) => {
         .catch(() => console.log("Thất bại!"));
 };
 const renderProduct = () => {
-    // lấy danh sách sản phẩm
-
     axios.get(`${API}/products`).then((response) => {
         if (!productList) return;
         productList.innerHTML = response.data
